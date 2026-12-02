@@ -1,0 +1,6 @@
+{
+  "records": "Ticket number 771. Meter 14. Amount 45. Date 2026-02-07.",
+  "anchor": "ticket number",
+  "fact": "meter 14",
+  "draft": "Ticket number 771 at meter 14 was 45 on 2026-02-07. These are the facts on the ticket."
+}
